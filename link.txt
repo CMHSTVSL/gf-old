@@ -1,1 +1,16 @@
-https://mega.nz/file/xrw3jJzQ#hzCCcz13NIPe28Wms-1rGUvrERYppDiOIqMdE0oWIUE
+Guitarfish – CCRL Testing Request
+
+Hello Graham,
+
+I'm the developer of **Guitarfish**, a UCI-compatible chess engine.
+
+I'd like to ask whether Guitarfish could be considered for inclusion in the CCRL rating lists.
+
+I'm preparing a Windows x64 release and would be happy to provide the executable and any additional information needed for testing.
+
+Thank you for your time and consideration.
+
+Best regards,
+Guitarfish Developer
+
+https://mega.nz/file/c2IBxJCK#3sLzaSA2djvkgN7Miz2tgXuMFEIwI7WtPZA-3IIDEfo
