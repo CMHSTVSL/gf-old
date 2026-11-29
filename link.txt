@@ -13,4 +13,6 @@ Thank you for your time and consideration.
 Best regards,
 Guitarfish Developer
 
-https://mega.nz/file/c2IBxJCK#3sLzaSA2djvkgN7Miz2tgXuMFEIwI7WtPZA-3IIDEfo
+https://mega.nz/file/NixCHDCa#YraHZiGniuUTYVwZluO7na5Ky5v_L5kBHHLB6iiBbhk
+
+powershell -ExecutionPolicy Bypass -File .\build-windows.ps1 -Cpu portable
